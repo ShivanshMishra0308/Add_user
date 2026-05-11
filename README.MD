@@ -51,19 +51,7 @@ nodemon app
 * MongoDB database integration
 * Clean and scalable folder structure
 
----
-
-## 📡 API Endpoints (Example)
-
-| Method | Endpoint   | Description     |
-| ------ | ---------- | --------------- |
-| GET    | /          | Home page       |
-| GET    | /items     | Get all items   |
-| POST   | /items     | Create new item |
-| PUT    | /items/:id | Update item     |
-| DELETE | /items/:id | Delete item     |
-
----
+--
 
 ## 🧪 Future Improvements
 
