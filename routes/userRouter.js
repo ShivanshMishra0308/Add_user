@@ -1,3 +1,4 @@
+import express from "express";
 import {
   getAllUsers,
   showUser,
@@ -7,25 +8,15 @@ import {
   updateUser,
   destroy,
   search,
-  RenderRegister,
-  register,
-  RenderLogin,
-  Login,
-  Logout
 } from "../controller/userController.js";
 
-import express from "express";
-import { authMiddleware , guestMiddleware} from "../middleware.js";
+import { authMiddleware } from "../middleware.js";
 
 const router = express.Router();
 
-
-router.route("/register").get(RenderRegister).post(register);
-router.route("/login").get(guestMiddleware , RenderLogin).post(Login);
-router.get("/logout", Logout);
-
-router.route("/")
-  .get(authMiddleware, getAllUsers)
+router
+  .route("/")
+  .get(getAllUsers)
   .post(authMiddleware, createUser);
 
 router.get("/new", authMiddleware, RenderNewUser);
@@ -33,7 +24,8 @@ router.get("/search", authMiddleware, search);
 
 router.get("/:id/edit", authMiddleware, renderUpdateUser);
 
-router.route("/:id")
+router
+  .route("/:id")
   .get(authMiddleware, showUser)
   .patch(authMiddleware, updateUser)
   .delete(authMiddleware, destroy);
