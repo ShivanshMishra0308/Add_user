@@ -1,78 +1,90 @@
-/* Reset */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: 'Segoe UI', sans-serif;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",sans-serif;
 }
 
-/* Body */
-body {
-  background: black;
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(
+        135deg,
+        #4f46e5,
+        #7c3aed
+    );
+    padding:20px;
 }
 
-/* Form */
-form {
-  background: white;
-  padding: 30px;
-  border-radius: 15px;
-  width: 90%;
-  max-width: 450px;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+.container{
+    width:100%;
+    max-width:500px;
 }
 
-/* Heading */
-h1 {
-  text-align: center;
-  margin-bottom: 20px;
-  color: #333;
+.form-card{
+    background:#ffffff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
 }
 
-/* Labels */
-label {
-  display: block;
-  margin-top: 10px;
-  font-weight: 500;
-  color: #555;
+.form-card h1{
+    text-align:center;
+    color:#4f46e5;
+    margin-bottom:8px;
 }
 
-/* Inputs */
-input {
-  width: 100%;
-  padding: 10px;
-  margin-top: 5px;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  outline: none;
-  transition: 0.3s;
+.subtitle{
+    text-align:center;
+    color:#64748b;
+    margin-bottom:30px;
 }
 
-/* Focus Effect */
-input:focus {
-  border-color: #ff7e5f;
-  box-shadow: 0 0 5px rgba(255, 126, 95, 0.5);
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
 }
 
-/* Button */
-#submit-btn {
-  width: 100%;
-  margin-top: 20px;
-  padding: 12px;
-  border: none;
-  background: blue;
-  color: white;
-  font-size: 16px;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: 0.3s;
+label{
+    font-weight:600;
+    color:#334155;
 }
 
-/* Hover */
-#submit-btn:hover {
-  background: rgb(78, 78, 187);
-  transform: scale(1.03);
+input{
+    padding:13px 15px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    outline:none;
+    font-size:15px;
+    transition:.3s;
+}
+
+input:focus{
+    border-color:#4f46e5;
+    box-shadow:0 0 0 3px rgba(79,70,229,.15);
+}
+
+.submit-btn{
+    margin-top:10px;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(
+        135deg,
+        #4f46e5,
+        #7c3aed
+    );
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.submit-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 20px rgba(79,70,229,.25);
 }

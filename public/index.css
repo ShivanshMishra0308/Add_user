@@ -1,141 +1,124 @@
-/* Reset */
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
 }
 
-/* Body */
 body {
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+    background: #f8fafc;
+    min-height: 100vh;
+    color: #1e293b;
 }
 
-/* Container */
 .container {
-  background: #fff;
-  padding: 30px;
-  border-radius: 15px;
-  width: 90%;
-  max-width: 600px;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
 }
 
-/* Title */
+.top-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
 .title {
-  text-align: center;
-  margin-bottom: 20px;
-  color: #333;
+    font-size: 2.5rem;
+    color: #4f46e5;
+    font-weight: 700;
 }
 
-/* New Button */
-.new-btn {
-  text-align: center;
-  margin-bottom: 20px;
+.search-form {
+    display: flex;
+    gap: 10px;
 }
 
-.new-btn button {
-  padding: 10px 20px;
-  border: none;
-  background: #667eea;
-  color: white;
-  border-radius: 8px;
-  cursor: pointer;
-  font-size: 16px;
-  transition: 0.3s;
+.search-form input {
+    padding: 12px 15px;
+    width: 280px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    outline: none;
+    font-size: 1rem;
 }
 
-.new-btn button:hover {
-  background: #5a67d8;
-  transform: scale(1.05);
+.search-form input:focus {
+    border-color: #4f46e5;
 }
 
-/* User List */
+.search-form button,
+.new-user-btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(
+        135deg,
+        #4f46e5,
+        #7c3aed
+    );
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.search-form button:hover,
+.new-user-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(79, 70, 229, 0.25);
+}
+
+.action-section {
+    margin: 25px 0;
+}
+
 .user-list {
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(280px, 1fr)
+    );
+    gap: 20px;
 }
 
-/* User Card */
 .user-card {
-  padding: 15px;
-  border-radius: 10px;
-  background: #f7f7f7;
-  transition: 0.3s;
+    text-decoration: none;
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
 }
 
 .user-card:hover {
-  background: #e6ecff;
-  transform: translateY(-3px);
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(79, 70, 229, 0.15);
 }
 
-/* Link */
-.user-card a {
-  text-decoration: none;
-  color: #333;
-  display: block;
+.user-card h3 {
+    color: #1e293b;
+    margin-bottom: 10px;
 }
 
 .user-card p {
-  font-size: 16px;
+    color: #64748b;
 }
 
-/* Header */
-.header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
+@media (max-width: 768px) {
+    .top-section {
+        flex-direction: column;
+        align-items: stretch;
+    }
 
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  padding: 15px 20px;
-  border-radius: 10px;
-  margin-bottom: 20px;
+    .search-form {
+        width: 100%;
+    }
 
-  color: white;
-}
-
-/* Title inside header */
-.header .title {
-  font-size: 22px;
-  font-weight: bold;
-  color: white;
-}
-
-/* Search form */
-.header form {
-  display: flex;
-  gap: 10px;
-}
-
-/* Input */
-.header input {
-  padding: 8px 12px;
-  border-radius: 6px;
-  border: none;
-  outline: none;
-  font-size: 14px;
-}
-
-/* Button */
-.header button {
-  padding: 8px 14px;
-  border: none;
-  background: white;
-  color: #667eea;
-  border-radius: 6px;
-  cursor: pointer;
-  font-weight: 500;
-  transition: 0.3s;
-}
-
-/* Hover effect */
-.header button:hover {
-  background: #f1f1f1;
-  transform: scale(1.05);
+    .search-form input {
+        width: 100%;
+    }
 }

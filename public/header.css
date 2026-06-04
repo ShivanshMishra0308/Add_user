@@ -1,0 +1,86 @@
+/* Navbar */
+
+.navbar{
+    background: linear-gradient(
+        135deg,
+        #312e81,
+        #4f46e5,
+        #7c3aed
+    ) !important;
+
+    padding: 12px 25px;
+    box-shadow: 0 6px 20px rgba(0,0,0,.15) !important;
+}
+
+/* Brand */
+
+.navbar-brand{
+    font-size: 1.4rem;
+    letter-spacing: .5px;
+    transition: .3s;
+}
+
+.navbar-brand:hover{
+    transform: scale(1.03);
+}
+
+/* Login Button */
+
+.btn-outline-light{
+    border-width: 2px;
+    border-radius: 10px;
+    padding: 8px 18px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn-outline-light:hover{
+    transform: translateY(-2px);
+}
+
+/* Sign Up Button */
+
+.btn-primary{
+    border: none;
+    border-radius: 10px;
+    padding: 8px 18px;
+    font-weight: 600;
+
+    background: white !important;
+    color: #4f46e5 !important;
+
+    transition: .3s;
+}
+
+.btn-primary:hover{
+    transform: translateY(-2px);
+    background: #f8fafc !important;
+}
+
+/* Logout Button */
+
+.btn-outline-light[href="/auth/logout"]{
+    background: #ef4444;
+    border-color: #ef4444;
+    color: white;
+}
+
+.btn-outline-light[href="/auth/logout"]:hover{
+    background: #dc2626;
+    border-color: #dc2626;
+}
+
+/* Mobile */
+
+@media (max-width: 991px){
+
+    .navbar-collapse{
+        margin-top: 15px;
+        padding-top: 15px;
+        border-top: 1px solid rgba(255,255,255,.2);
+    }
+
+    .d-flex{
+        gap: 10px;
+    }
+}

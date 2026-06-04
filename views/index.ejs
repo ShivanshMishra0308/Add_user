@@ -3,36 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Users</title>
+    <title>All Users</title>
     <link rel="stylesheet" href="/index.css">
 </head>
 <body>
-      <%-include("include/header.ejs") %>
+
+    <%- include("include/header.ejs") %>
+
     <div class="container">
-        <div class="header">
-            <h1 class="title">All Users</h1>     
-            <form action="/users/search" method="GET">
-                <input type="text" name="searchQuery">
-                <button>submit</button>
+
+        <div class="top-section">
+            <h1 class="title">👥 User Management</h1>
+
+            <form action="/users/search" method="GET" class="search-form">
+                <input
+                    type="text"
+                    name="searchQuery"
+                    placeholder="Search users..."
+                >
+                <button type="submit">Search</button>
             </form>
         </div>
 
-        <div class="new-btn">
+        <div class="action-section">
             <form action="/users/new" method="GET">
-                <button class="new-btn">New User</button>
+                <button class="new-user-btn">
+                    + New User
+                </button>
             </form>
         </div>
 
         <div class="user-list">
             <% for(let user of users) { %>
-                <div class="user-card">
-                    <a href="/users/<%= user._id %>">
-                        <p><strong>Name:</strong> <%= user.name %></p>
-                    </a>
-                </div>
+                <a href="/users/<%= user._id %>" class="user-card">
+                    <h3><%= user.name %></h3>
+                    <p>View User Details →</p>
+                </a>
             <% } %>
         </div>
+
     </div>
+
     <%- include("include/footer.ejs") %>
 
 </body>

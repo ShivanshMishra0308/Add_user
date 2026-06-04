@@ -1,45 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Details</title>
     <link rel="stylesheet" href="/show.css">
-    <title>Users</title>
 </head>
-
 <body>
 
-    <div class="container">
-        <h1 class="title">
-            <%= user.name %>
-        </h1>
+<div class="container">
 
-        <div class="user-list">
-            <div class="user-card">
-                <p><strong>Name:</strong>
-                    <%= user._id %>
-                </p>
-                <p><strong>Email:</strong>
-                    <%= user.email %>
-                </p>
-                <p><strong>Age:</strong>
-                    <%= user.age %>
-                </p>
-                <p><strong>Address:</strong>
-                    <%= user.address %>
-                </p>
+    <div class="profile-card">
+
+        <div class="profile-header">
+            <div class="avatar">
+                <%= user.name.charAt(0).toUpperCase() %>
             </div>
-            <div class="btn">
-                <a href="/users/<%= user._id %>/edit" class="edit_btn">edit ...</a>
-                <a href="/users">Back..</a>
-                <form action="/users/<%= user._id %>?_method=DELETE" method="POST">
-                    <button class="delete-btn">delete</button>
-                </form>
-            </div>
+
+            <h1><%= user.name %></h1>
         </div>
+
+        <div class="user-info">
+
+            <div class="info-row">
+                <span>User ID</span>
+                <p><%= user._id %></p>
+            </div>
+
+            <div class="info-row">
+                <span>Email</span>
+                <p><%= user.email %></p>
+            </div>
+
+            <div class="info-row">
+                <span>Age</span>
+                <p><%= user.age %></p>
+            </div>
+
+            <div class="info-row">
+                <span>Address</span>
+                <p><%= user.address %></p>
+            </div>
+
+        </div>
+
+        <div class="action-buttons">
+
+            <a href="/users/<%= user._id %>/edit" class="edit-btn">
+                ✏️ Edit
+            </a>
+
+            <a href="/users" class="back-btn">
+                ← Back
+            </a>
+
+            <form
+                action="/users/<%= user._id %>?_method=DELETE"
+                method="POST"
+            >
+                <button class="delete-btn">
+                    🗑 Delete
+                </button>
+            </form>
+
+        </div>
+
     </div>
 
-</body>
+</div>
 
+</body>
 </html>
