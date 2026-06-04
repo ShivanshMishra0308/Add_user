@@ -60,8 +60,8 @@
 /* Logout Button */
 
 .btn-outline-light[href="/auth/logout"]{
-    background: #ef4444;
-    border-color: #ef4444;
+    background: #350568;
+    border-color: #1c9fd2;
     color: white;
 }
 
