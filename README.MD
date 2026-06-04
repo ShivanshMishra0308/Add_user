@@ -38,7 +38,7 @@ MONGO_URI=your_mongodb_connection_string
 ### 4️⃣ Run the application
 
 ```bash
-nodemon app
+npm run dev
 ```
 
 -
@@ -55,8 +55,6 @@ nodemon app
 
 ## 🧪 Future Improvements
 
-* Add authentication (JWT)
-* Improve UI/UX
 * Add validation and error handling
 * Deploy to cloud (Render / Vercel / AWS)
 
